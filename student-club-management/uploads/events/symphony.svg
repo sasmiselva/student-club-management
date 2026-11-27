@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="eg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#9D174D"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#eg3)"/>
+  <circle cx="300" cy="105" r="45" fill="none" stroke="#F472B6" stroke-width="5"/>
+  <path d="M292 90v30l20-15z" fill="#F472B6"/>
+  <text x="300" y="195" font-family="system-ui, sans-serif" font-size="32" fill="#FFFFFF" text-anchor="middle" font-weight="800">SYMPHONY FEST</text>
+  <text x="300" y="230" font-family="system-ui, sans-serif" font-size="17" fill="#FBCFE8" text-anchor="middle">Annual Campus Music &amp; Acoustic Night</text>
+</svg>

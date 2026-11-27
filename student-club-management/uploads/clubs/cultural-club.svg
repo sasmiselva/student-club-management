@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#9D174D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#g3)"/>
+  <circle cx="200" cy="85" r="36" fill="none" stroke="#F472B6" stroke-width="4"/>
+  <path d="M190 70v30l24-15z" fill="#F472B6"/>
+  <text x="200" y="155" font-family="system-ui, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="700">CULTURAL &amp; MUSIC SOCIETY</text>
+  <text x="200" y="185" font-family="system-ui, sans-serif" font-size="14" fill="#FBCFE8" text-anchor="middle">Acoustics &bull; Theatre &bull; Classical &amp; Rock</text>
+</svg>

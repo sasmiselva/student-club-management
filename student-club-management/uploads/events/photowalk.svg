@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="eg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#eg4)"/>
+  <rect x="235" y="65" width="130" height="80" rx="12" fill="none" stroke="#FBBF24" stroke-width="5"/>
+  <circle cx="300" cy="105" r="25" fill="none" stroke="#FBBF24" stroke-width="4"/>
+  <text x="300" y="200" font-family="system-ui, sans-serif" font-size="30" fill="#FFFFFF" text-anchor="middle" font-weight="800">LENS &amp; LIGHT WALK</text>
+  <text x="300" y="235" font-family="system-ui, sans-serif" font-size="17" fill="#FEF3C7" text-anchor="middle">Campus Photowalk &amp; Photo Exhibition</text>
+</svg>
